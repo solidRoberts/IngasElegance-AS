@@ -309,3 +309,18 @@ footer .bunn a{color:var(--on-plum);text-underline-offset:3px}
 .pl-note{text-align:center;font-style:italic;color:var(--muted)}
 .pl-under{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem 2rem;padding-top:1.2rem;border-top:1px solid var(--blush-2)}
 .pl-under p{max-width:34ch;color:var(--muted)}
+
+/* ---------- undersider ---------- */
+.under .wrap{padding-block:0}
+.under h1{font-size:calc(clamp(2.9rem,7vw,5rem) * var(--d-scale))}
+.brod{padding-top:0}
+.brod .wrap{display:grid;gap:1.1rem;max-width:50rem}
+.brod h2{font-size:calc(clamp(1.9rem,4vw,2.6rem) * var(--d-scale));margin-top:1.6rem}
+.brod p,.brod li{color:var(--muted)}
+.brod strong{color:var(--ink);font-weight:500}
+.brod ul{padding-left:1.2rem;display:grid;gap:.5rem}
+.brod a{color:var(--rose-dk);text-underline-offset:3px}
+.tre{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:1.6rem}
+.tre img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:20px}
+.sti{font-size:.95rem;color:var(--muted)}
+.sti a{color:var(--rose-dk);text-underline-offset:3px}
