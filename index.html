@@ -41,7 +41,7 @@
     "addressLocality": "Rælingen",
     "addressCountry": "NO"
   },
-  "priceRange": "250–800 kr",
+  "priceRange": "150–900 kr",
   "description": "Gel-negler, manikyr, pedikyr og voksing i Stallbakken 5C i Rælingen. Timer etter avtale.",
   "founder": { "@type": "Person", "name": "Inga Spole" },
   "hasOfferCatalog": {
@@ -49,10 +49,11 @@
     "name": "Behandlinger",
     "itemListElement": [
       { "@type": "Offer", "priceSpecification": { "@type": "PriceSpecification", "price": "750", "priceCurrency": "NOK" }, "itemOffered": { "@type": "Service", "name": "Gel-negler" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Manikyr" } },
+      { "@type": "Offer", "priceSpecification": { "@type": "PriceSpecification", "price": "900", "priceCurrency": "NOK" }, "itemOffered": { "@type": "Service", "name": "Gel-negler med forlengelse" } },
+      { "@type": "Offer", "priceSpecification": { "@type": "PriceSpecification", "price": "350", "priceCurrency": "NOK" }, "itemOffered": { "@type": "Service", "name": "Manikyr" } },
       { "@type": "Offer", "priceSpecification": { "@type": "PriceSpecification", "price": "800", "priceCurrency": "NOK" }, "itemOffered": { "@type": "Service", "name": "Pedikyr" } },
       { "@type": "Offer", "priceSpecification": { "@type": "PriceSpecification", "price": "250", "priceCurrency": "NOK" }, "itemOffered": { "@type": "Service", "name": "Parafin behandling" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Voksing" } }
+      { "@type": "Offer", "priceSpecification": { "@type": "PriceSpecification", "price": "150", "priceCurrency": "NOK" }, "itemOffered": { "@type": "Service", "name": "Voksing, per kroppsdel" } }
     ]
   }
 }
@@ -138,6 +139,7 @@
       <svg class="hjornekvist" viewBox="0 0 200 320" aria-hidden="true"><use href="#kvist"/></svg>
       <span class="ikon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 11V6a2 2 0 0 0-4 0"/><path d="M14 10V4a2 2 0 0 0-4 0v2"/><path d="M10 10.5V6a2 2 0 0 0-4 0v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-6-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.83L7 15"/></svg></span>
       <h3>Manikyr</h3>
+      <p class="kortpris">350 kr <small>uten gel</small></p>
       <p class="beskr">Stell av negler og neglebånd, filing og form. Kan kombineres med gel-lakk.</p>
       <a class="ring-om" href="/manikyr">Les mer om manikyr</a>
     </article>
@@ -153,7 +155,8 @@
       <svg class="hjornekvist" viewBox="0 0 200 320" aria-hidden="true"><use href="#kvist"/></svg>
       <span class="ikon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c3.3 4.3 5.5 7.6 5.5 10.6a5.5 5.5 0 0 1-11 0C6.5 10.6 8.7 7.3 12 3z"/><path d="M9.5 14.5a2.6 2.6 0 0 0 2.5 2.4"/></svg></span>
       <h3>Voksing</h3>
-      <p class="beskr">Hårfjerning med voks. Ring eller send SMS for å høre om behandlinger og pris.</p>
+      <p class="kortpris">150 kr <small>per kroppsdel</small></p>
+      <p class="beskr">Hårfjerning med voks. Ring eller send SMS og si hvor du vil fjerne hår.</p>
       <p class="ekstra">Kursbevis i voksing fra Elisanda</p>
       <a class="ring-om" href="/voksing">Les mer om voksing</a>
     </article>
@@ -162,11 +165,14 @@
     <div class="pl-topp"><span class="label">Prisliste</span><h3 id="pris-tittel">Hva koster det?</h3></div>
     <ul class="pl-rader">
       <li><span class="pl-navn">Gel-negler</span><span class="pl-pris">750 kr</span></li>
+      <li><span class="pl-navn">Gel-negler med forlengelse</span><span class="pl-pris">900 kr</span></li>
+      <li><span class="pl-navn">Manikyr uten gel</span><span class="pl-pris">350 kr</span></li>
       <li><span class="pl-navn">Pedikyr</span><span class="pl-pris">800 kr</span></li>
       <li><span class="pl-navn">Parafin behandling</span><span class="pl-pris">250 kr</span></li>
+      <li><span class="pl-navn">Voksing, per kroppsdel</span><span class="pl-pris">150 kr</span></li>
     </ul>
-    <p class="pl-note">*Lett design er inkludert.</p>
-    <div class="pl-under"><p>Manikyr og voksing? Send en SMS, så får du pris før du bestiller time.</p><a class="btn btn-fylt" href="sms:+4799410930"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>Send SMS</a></div>
+    <p class="pl-note">Manikyr, gel-lakk og enkelt design er inkludert i prisene på gel-negler.</p>
+    <div class="pl-under"><p>Vil du ha noe mer avansert? Send en SMS, så får du pris før du bestiller time.</p><a class="btn btn-fylt" href="sms:+4799410930"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>Send SMS</a></div>
   </div>
 </div></section>
 
@@ -243,7 +249,7 @@
   <div class="sec-topp vis"><span class="label">Spørsmål og svar</span><h2 id="sp-tittel">Lurer du på noe?</h2><p>Finner du ikke svaret her, er det bare å ringe eller sende en SMS.</p></div>
   <div class="sp vis">
     <details><summary>Hvordan bestiller jeg time?</summary><p>Ring eller send en SMS til 994 10 930. Jeg har timer etter avtale, så vi finner en tid som passer deg.</p></details>
-    <details><summary>Hva koster det?</summary><p>Gel-negler koster 750 kr (lett design er inkludert), pedikyr 800 kr og parafin behandling 250 kr. For manikyr og voksing, send en SMS, så får du pris før du bestiller time.</p></details>
+    <details><summary>Hva koster det?</summary><p>Gel-negler koster 750 kr, og 900 kr med forlengelse. Manikyr og enkelt design er inkludert. Manikyr uten gel koster 350 kr, pedikyr 800 kr, parafin behandling 250 kr og voksing 150 kr per kroppsdel.</p></details>
     <details><summary>Kan jeg ta med et bilde av negler jeg liker?</summary><p>Ja, ta gjerne med et bilde av det du ønsker deg, enten det er nude, french, glitter eller chrome.</p></details>
     <details><summary>Hva om jeg ikke får svar når jeg ringer?</summary><p>Send en SMS, så tar jeg kontakt.</p></details>
     <details><summary>Hvorfor kan jeg ikke bestille på nettet?</summary><p>Jeg vil heller snakke med deg. Da finner vi riktig behandling og en tid som passer, og du får vite prisen før du bestiller.</p></details>
